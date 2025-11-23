@@ -1,0 +1,7 @@
+{
+  "name": "BubuBai",
+  "description": "Advanced conversational AI with multi-source web research, grounding, and multi-modal capabilities. Modeled after high-end research assistants.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
